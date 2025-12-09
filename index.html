@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Biodecodificación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        <header>
+            <h1>Bio Calculadora</h1>
+            <p>Ingresa la fecha maestra</p>
+        </header>
+
+        <section class="entrada-datos">
+            <input type="date" id="fechaInput">
+            <button onclick="calcularCiclos()">Calcular Fechas</button>
+        </section>
+
+        <section class="resultados">
+            <div class="tarjeta">
+                <h3>Rango Yaciente (±10 días)</h3>
+                <p>Antes: <span id="diaMenos10">--/--/----</span></p>
+                <p>Después: <span id="diaMas10">--/--/----</span></p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Ciclos Biológicos</h3>
+                
+                <div class="sub-grupo">
+                    <h4>3 Meses</h4>
+                    <p>Antes: <span id="mesMenos3">--/--/----</span></p>
+                    <p>Después: <span id="mesMas3">--/--/----</span></p>
+                </div>
+
+                <div class="sub-grupo">
+                    <h4>6 Meses</h4>
+                    <p>Antes: <span id="mesMenos6">--/--/----</span></p>
+                    <p>Después: <span id="mesMas6">--/--/----</span></p>
+                </div>
+
+                <div class="sub-grupo">
+                    <h4>9 Meses</h4>
+                    <p>Antes: <span id="mesMenos9">--/--/----</span></p>
+                    <p>Después: <span id="mesMas9">--/--/----</span></p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
